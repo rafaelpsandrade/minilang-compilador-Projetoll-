@@ -8,10 +8,6 @@ Projeto da Unidade II da disciplina **Linguagens Formais e Compiladores**. A Min
 - Yago Carvalho
 - Bruno Valença Gama de Jesus
 
-## Video da apresentação
-
-link: https://youtu.be/R7P0IVuBjGA
-
 ## Arquitetura
 
 O processamento segue o pipeline **código-fonte → lexer → parser descendente recursivo → AST → interpretador**.
@@ -64,9 +60,9 @@ O interpretador limita cada laço a 10.000 iterações por padrão para evitar q
 - `exemplos/`: programas de demonstração.
 - `declaracao_IA.md`: declaração obrigatória da ferramenta e das finalidades de uso.
 
-## Publicação e apresentação
+## Publicação
 
-O repositório deve permanecer público. Cada integrante deve postar individualmente o link no espaço indicado no Teams. O vídeo de apresentação de cinco minutos deve ser adicionado em `docs/apresentacao.mp4` ou disponibilizado por link público registrado no README. O vídeo está disponível em [docs/apresentacao.mp4](docs/apresentacao.mp4); duração de 3min22s (inferior aos cinco minutos solicitados). Todos os integrantes devem executar o projeto e conseguir explicar suas decisões técnicas.
+O repositório deve permanecer público. Cada integrante deve postar individualmente o link no espaço indicado no Teams. Todos os integrantes devem executar o projeto e conseguir explicar suas decisões técnicas.
 
 ## Uso de IA
 
